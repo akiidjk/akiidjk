@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" role="img" aria-label="Francesco Memoli. Systems and security. Zig, Go, web exploitation.">
+  <rect x=".5" y=".5" width="839" height="259" fill="#080808" stroke="#2a2a2a"/>
+  <g font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="84" letter-spacing="-3.5" fill="#E8E8E3">
+    <text x="36" y="104">FRANCESCO</text>
+    <text x="36" y="182">MEMOLI</text>
+  </g>
+  <rect x="780" y="36" width="24" height="24" fill="#C7FF2E"/>
+  <text x="38" y="228" font-family="'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace" font-size="20" fill="#999999">Zig / Go / web exploitation</text>
+</svg>
