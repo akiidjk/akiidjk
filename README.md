@@ -1,68 +1,43 @@
-Francesco Memoli
-==========================
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Francesco Memoli. Systems and security. Zig, Go, web exploitation." width="100%">
+</picture>
 
-Student at UNISA, Software Dev, CTF player and co-founder of @bytethecookies
------------------------
+Software engineer at [JET Company](https://jetcompany.co), Computer Science student at the University of Salerno and co-founder of the CTF team [ByteTheCookies](https://bytethecookies.org). I write systems software and the tools my team competes with.
 
-I am a second-year Computer Science student at the University of Salerno (UNISA), passionate about technology, innovation and problem-solving. I have a solid grounding in Python and practical experience in various IT areas. I am currently focusing on cybersecurity, actively participating in Capture the Flag (CTF) competitions, particularly web exploitation.
+### Systems
 
-Alongside cybersecurity, I have a strong interest in **Microservices, Scalability, DevOps and distributed systems architecture**. I am fascinated by how modern systems are designed, deployed, observed and evolved at scale. I enjoy studying topics such as service decomposition, API design, database ownership, event-driven architectures, deployment pipelines, observability, containers, infrastructure automation, resilience, fault isolation and continuous delivery.
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| [**matrix-sdk-zig**](https://github.com/akiidjk/matrix-sdk-zig) | Matrix client SDK with crash-safe sync and opt-in E2EE | Zig, Rust, SQLite |
+| [**zatrix**](https://github.com/akiidjk/zatrix) | Native Matrix desktop client, no browser engine | Zig |
+| [**origo**](https://github.com/go-origo/origo) | One typed function served over seven transports | Go |
+| [**zdiff**](https://github.com/akiidjk/zdiff) | Myers diff as a library and CLI | Zig |
+| [**ZES**](https://github.com/akiidjk/ZES) | NES emulator, written to learn the hardware | Zig |
 
-My goal is to learn, learn, learn, never stop learning, and become better than yesterday.
+### Security and CTF
 
-* ✉️ You can contact me at [akiidjk@proton.me](mailto:akiidjk@proton.me)
-* 🚀 I'm currently working on private projects for clients, and I actively participate in CTFs with my [team](https://bytethecookies.github.io/) every week. 🍪
-* 🧠 I'm currently learning Web exploitation, Zig programming, Microservices architecture, DevOps practices and scalable system design
-* 🤝 I'm open to any type of project — contact me for any idea
-* ⚡ I use Arch btw
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| [**CookieFarm**](https://github.com/ByteTheCookies/CookieFarm) | Attack/defense framework: exploit runs, flag submission, monitoring | Go, Python |
+| [**DiscordCTFHelper**](https://github.com/ByteTheCookies/DiscordCTFHelper) | Discord bot that runs a team's CTFs: CTFtime events, votes, challenge threads, flags | Go |
+| [**adh**](https://github.com/akiidjk/adh) | Self-hosted webhook catcher with request search and XSS reports | TypeScript, Go, Redis |
+| [**Styx**](https://github.com/akiidjk/Styx) | Firewall experiment on eBPF and XDP | Go, C |
 
-### Interests
+### Record
 
-Some topics I am currently exploring:
+- **2025** ByteTheCookies: [10th in Italy, 225th worldwide](https://ctftime.org/team/309819) on CTFtime
+- **2025, 2026** Tutor, CyberChallenge.IT
+- **2024, 2025** Finalist, Olicyber.IT
+- **2023** Finalist, CyberChallenge.IT
 
-* Web exploitation and application security
-* Microservices and distributed systems
-* Service decomposition and domain boundaries
-* API design and inter-service communication
-* Event-driven architecture
-* Scalability, reliability and fault tolerance
-* Observability, logging, metrics and tracing
-* CI/CD, containers and infrastructure automation
-* DevOps culture and production-ready deployment workflows
+### Activity
 
-### Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akiidjk/akiidjk/stats-output/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/akiidjk/akiidjk/stats-output/stats-light.svg" alt="GitHub activity: contributions per week, merged pull requests and languages" width="100%">
+</picture>
 
-I have used many different things, and I learn about new technologies every day. I am too young to get stuck on one topic, but here are some things I use frequently.
+[akiidjk.dev](https://akiidjk.dev) · [akiidjk@proton.me](mailto:akiidjk@proton.me)
 
-<div>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" title="bash" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/zig/zig-original.svg" alt="Zig" title="Zig" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" title="Go" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="Postgres" title="Postgres" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="Mongo" title="Mongo" width="35">
-</div>
-<div>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind" title="Tailwind" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Nextjs" title="Nextjs" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bun/bun-original.svg" alt="Bun" title="Bun" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="35">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="35">
-</div>
-<br>
-
-### Badges
-
-<div data-importer="profile-views" align="left">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=akiidjk.akiidjk&"  />
-</div>
-
-<!-- <b>My GitHub Stats</b>
-
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/akiidjk/akiidjk/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=akiidjk&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div> -->
+![Profile visitors](https://visitor-badge.laobi.icu/badge?page_id=akiidjk.akiidjk&)
