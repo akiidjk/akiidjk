@@ -5,6 +5,8 @@
 
 Software engineer at [JET Company](https://jetcompany.co), Computer Science student at the University of Salerno and co-founder of the CTF team [ByteTheCookies](https://bytethecookies.org). I write systems software and the tools my team competes with.
 
+I love Microservices, DevOps, Web Security, Backend development and learn, learn, learn....
+
 ### Systems
 
 | Project | What it is | Built with |
