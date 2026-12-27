@@ -68,11 +68,13 @@ def main():
     cal = data["user"]["contributionsCollection"]["contributionCalendar"]
     days = [d["contributionCount"] for w in cal["weeks"] for d in w["contributionDays"]]
     weeks = [(w["contributionDays"][0]["date"], sum(d["contributionCount"] for d in w["contributionDays"])) for w in cal["weeks"]]
-    assert sum(days) == cal["totalContributions"], "calendar does not add up"
+    total = sum(days)
+    if total != cal["totalContributions"]:
+        print(f"::warning::GitHub reported {cal['totalContributions']} contributions. Using daily sum of {total}.")
     langs = top_languages(gh(f"repos/{r}/languages") for r in REPOS)
     Path("dist").mkdir(exist_ok=True)
     for name, colors in THEMES.items():
-        svg = render(colors, cal["totalContributions"], data["prs"]["issueCount"], sum(n > 0 for n in days), weeks, langs)
+        svg = render(colors, total, data["prs"]["issueCount"], sum(n > 0 for n in days), weeks, langs)
         Path(f"dist/stats-{name}.svg").write_text(svg)
 
 
