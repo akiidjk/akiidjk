@@ -9,8 +9,8 @@ USER = "akiidjk"
 REPOS = """akiidjk/matrix-sdk-zig akiidjk/zatrix go-origo/origo akiidjk/zdiff akiidjk/ZES
 ByteTheCookies/CookieFarm ByteTheCookies/DiscordCTFHelper akiidjk/adh akiidjk/Styx""".split()
 THEMES = {
-    "dark": dict(bg="#080808", fg="#E8E8E3", mu="#999999", ln="#2a2a2a", ac="#C7FF2E"),
-    "light": dict(bg="#F6F6F2", fg="#080808", mu="#565656", ln="#C9C9C4", ac="#5E7D00"),
+    "dark": dict(bg="#080808", fg="#E8E8E3", mu="#999999", ln="#2a2a2a", ac="#C4BBD6"),
+    "light": dict(bg="#F6F6F2", fg="#080808", mu="#565656", ln="#C9C9C4", ac="#705C91"),
 }
 QUERY = """{ user(login: "%s") { contributionsCollection { contributionCalendar {
   totalContributions weeks { contributionDays { date contributionCount } } } } }

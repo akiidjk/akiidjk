@@ -4,6 +4,6 @@
     <text x="36" y="104">FRANCESCO</text>
     <text x="36" y="182">MEMOLI</text>
   </g>
-  <rect x="780" y="36" width="24" height="24" fill="#5E7D00"/>
+  <rect x="780" y="36" width="24" height="24" fill="#705C91"/>
   <text x="38" y="228" font-family="'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace" font-size="20" fill="#565656">Zig / Go / web exploitation</text>
 </svg>
